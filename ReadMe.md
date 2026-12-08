@@ -1,24 +1,72 @@
-# 💫 About Me:
-🔭 I’m currently working on UI UX design in Flutter apps<br>👯 Looking to collaborate on Flutter Projects<br>🌱 Currently learning State Management and FireBase Integration<br>📫 Reach me at farzan.kazi@somaiya.edu
+# Hey, I'm Farzan 👋
 
+### Software Developer · Web · Mobile · Creative Technology
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/530601312925122560) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/farzankazi.exe) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/farzan-kazi) 
+I enjoy building digital experiences across web, mobile, and interactive applications. My interests span frontend engineering, app development, game development, and automation.
 
-# 💻 Tech Stack:
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=kazi-farzan&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=kazi-farzan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kazi-farzan&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I like understanding how things work, experimenting with new technologies, and turning ideas into functional, thoughtful products.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=kazi-farzan&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- 📍 Mumbai, India
+- 🎓 M.Sc. Computer Science
+- 💻 Interested in Web Development, Mobile Apps & Game Development
+- 🌱 Currently exploring modern frontend engineering, Three.js and interactive 3D experiences
 
 ---
-[![](https://visitcount.itsvg.in/api?id=kazi-farzan&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Tech Stack
+
+**Languages & Frameworks**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-1F2118?style=flat-square&logo=javascript&logoColor=D9C77A)
+![Dart](https://img.shields.io/badge/Dart-1F2118?style=flat-square&logo=dart&logoColor=8BB8D8)
+![C%23](https://img.shields.io/badge/C%23-1F2118?style=flat-square&logo=csharp&logoColor=A4A36A)
+![HTML5](https://img.shields.io/badge/HTML5-1F2118?style=flat-square&logo=html5&logoColor=D99A6C)
+![CSS3](https://img.shields.io/badge/CSS3-1F2118?style=flat-square&logo=css3&logoColor=9BB1D0)
+![React](https://img.shields.io/badge/React-1F2118?style=flat-square&logo=react&logoColor=8BC5CE)
+![Flutter](https://img.shields.io/badge/Flutter-1F2118?style=flat-square&logo=flutter&logoColor=8BB8D8)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-1F2118?style=flat-square&logo=tailwindcss&logoColor=8BC5CE)
+
+**Development Tools & Platforms**
+
+![Firebase](https://img.shields.io/badge/Firebase-1F2118?style=flat-square&logo=firebase&logoColor=D9B86C)
+![Unity](https://img.shields.io/badge/Unity-1F2118?style=flat-square&logo=unity&logoColor=E9DFC8)
+![Three.js](https://img.shields.io/badge/Three.js-1F2118?style=flat-square&logo=threedotjs&logoColor=E9DFC8)
+![Blender](https://img.shields.io/badge/Blender-1F2118?style=flat-square&logo=blender&logoColor=D99A6C)
+![AWS](https://img.shields.io/badge/AWS-1F2118?style=flat-square&logo=amazonaws&logoColor=D9B86C)
+![Git](https://img.shields.io/badge/Git-1F2118?style=flat-square&logo=git&logoColor=D99A6C)
+![GitHub](https://img.shields.io/badge/GitHub-1F2118?style=flat-square&logo=github&logoColor=E9DFC8)
+![MariaDB](https://img.shields.io/badge/MariaDB-1F2118?style=flat-square&logo=mariadb&logoColor=9BB1D0)
+
+---
+
+## 💡 Areas of Interest
+
+- **Web Development:** Modern frontend development, responsive interfaces and interactive web experiences.
+- **App Development:** Building cross-platform applications using Flutter and Firebase.
+- **Game Development:** Exploring Unity, C# and interactive 3D environments.
+- **Automation:** Developing tools and workflows to simplify repetitive tasks and data processing.
+- **Creative Technology:** Experimenting with Three.js, Blender and visual storytelling.
+
+---
+
+## 🎯 Currently Exploring
+
+- Strengthening JavaScript and React fundamentals.
+- Building modern frontend applications with Vite and Tailwind CSS.
+- Exploring Three.js and React Three Fiber.
+- Improving problem-solving and core computer science concepts.
+- Experimenting with new ideas through personal projects.
+
+---
+
+## ☕ Beyond the Code
+
+When I'm not coding, you'll probably find me gaming, exploring music, practising singing, gardening or experimenting with video editing.
+
+I enjoy learning things outside my usual comfort zone just as much as exploring new technologies.
+
+---
+
+<p align="center">
+  <i>Building, breaking, learning, and building again.</i>
+</p>

@@ -66,6 +66,22 @@ When I'm not coding, you'll probably find me gaming, exploring music, practising
 I enjoy learning things outside my usual comfort zone just as much as exploring new technologies.
 
 ---
+## 🚀 Featured Project
+
+### Stylebook — A Field Guide to UI Aesthetics
+
+**28 styles. One interface. Pure CSS.**
+
+An interactive catalogue exploring 28 different UI aesthetics using the same React components and markup. Discover how typography, colour, borders, shadows and layout can completely transform an interface.
+
+- Explore 28 visual styles, from Swiss design and Bauhaus to Glassmorphism and Neubrutalism.
+- Compare different aesthetics using consistent UI components.
+- Learn how visual decisions influence usability and interface design.
+- Remix styles and experiment with different visual directions.
+
+**Built with:** React · CSS · Vite
+
+🌐 [Explore Stylebook](https://stylebook.farzankazi.com/)
 
 <p align="center">
   <i>Building, breaking, learning, and building again.</i>

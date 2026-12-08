@@ -1,3 +1,8 @@
+<!-- PROFILE BANNER -->
+<p align="center">
+  <img src="./profile-banner.png" width="100%" alt="Farzan Kazi - Developer Profile Banner">
+</p>
+
 # Hey, I'm Farzan 👋
 
 ### Software Developer · Web · Mobile · Creative Technology
@@ -8,8 +13,8 @@ I like understanding how things work, experimenting with new technologies, and t
 
 - 📍 Mumbai, India
 - 🎓 M.Sc. Computer Science
-- 💻 Interested in Web Development, Mobile Apps & Game Development
-- 🌱 Currently exploring modern frontend engineering, Three.js and interactive 3D experiences
+- 💻 Interested in Web Development, App Development & Game Development
+- 🌱 Exploring modern frontend engineering, Three.js and interactive 3D experiences
 
 ---
 
@@ -39,9 +44,34 @@ I like understanding how things work, experimenting with new technologies, and t
 
 ---
 
+## 🚀 Featured Project
+
+### Stylebook — A Field Guide to UI Aesthetics
+
+<p align="center">
+  <a href="https://stylebook.farzankazi.com/">
+    <img src="./assetsstylebook-preview.png" width="100%" alt="Stylebook - UI Aesthetics Showcase">
+  </a>
+</p>
+
+**28 styles. One interface. Pure CSS.**
+
+An interactive field guide exploring 28 different UI aesthetics through a consistent React interface.
+
+- Explore different visual design languages.
+- Compare typography, colours, layouts and component styling.
+- Understand how visual decisions influence user experience.
+- Experiment with different visual directions.
+
+**Built with:** React · CSS · Vite
+
+🌐 [Explore Stylebook](https://stylebook.farzankazi.com/)
+
+---
+
 ## 💡 Areas of Interest
 
-- **Web Development:** Modern frontend development, responsive interfaces and interactive web experiences.
+- **Web Development:** Modern frontend engineering, responsive interfaces and interactive web experiences.
 - **App Development:** Building cross-platform applications using Flutter and Firebase.
 - **Game Development:** Exploring Unity, C# and interactive 3D environments.
 - **Automation:** Developing tools and workflows to simplify repetitive tasks and data processing.
@@ -66,26 +96,6 @@ When I'm not coding, you'll probably find me gaming, exploring music, practising
 I enjoy learning things outside my usual comfort zone just as much as exploring new technologies.
 
 ---
-
-## 🚀 Featured Project
-
-### Stylebook — A Field Guide to UI Aesthetics
-
-\<p align="center">   \<a href="[https://stylebook.farzankazi.com/](https://stylebook.farzankazi.com/)">     \<img src="./assets/stylebook-preview\.png" width="100%" alt="Stylebook UI aesthetics showcase">   \</a> \</p>
-
-**28 styles. One interface. Pure CSS.**
-
-An interactive field guide exploring 28 different UI aesthetics through a consistent React interface.
-
-- Explore different visual design languages.
-- Compare typography, colours, layouts and component styling.
-- Understand how design choices influence user experience.
-- Experiment with different visual directions.
-
-**Tech:** React · CSS · Vite
-
-🌐 [Live Demo](https://stylebook.farzankazi.com/) · 💻 [Source Code](https://github.com/farzankazi/stylebook)
-
 
 <p align="center">
   <i>Building, breaking, learning, and building again.</i>

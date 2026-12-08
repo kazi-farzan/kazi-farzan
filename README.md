@@ -1,6 +1,6 @@
 <!-- PROFILE BANNER -->
 <p align="center">
-  <img src="./profile-banner.png" width="100%" alt="Farzan Kazi - Developer Profile Banner">
+  <img src="assets/profile-banner.png" width="100%" alt="Farzan Kazi - Developer Profile Banner">
 </p>
 
 # Hey, I'm Farzan 👋
@@ -50,7 +50,7 @@ I like understanding how things work, experimenting with new technologies, and t
 
 <p align="center">
   <a href="https://stylebook.farzankazi.com/">
-    <img src="./assetsstylebook-preview.png" width="100%" alt="Stylebook - UI Aesthetics Showcase">
+    <img src="assets/assetsstylebook-preview.png" width="100%" alt="Stylebook - UI Aesthetics Showcase">
   </a>
 </p>
 
